@@ -1,0 +1,11 @@
+# Un telco como red de sistemas: caso de estudio
+
+> Caso de estudio completo de un operador de fibra organizado por resultados: los antecedentes y la base teórica del enfoque sistémico, el árbol de valor hasta el EBITDA, el mapa de 35 sistemas con sus 77 relaciones y el expediente de cada sistema (contrato de resultados, modelo causal, intervenciones, capacidades, roles humanos y agentes de IA, interfaces, recursos, decisiones, observabilidad, evaluación, aprendizaje y gobierno), más la hoja de ruta y la plataforma que lo pone en marcha.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/telco-red-de-sistemas/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/telco-red-de-sistemas/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/telco-red-de-sistemas/temario.md)
