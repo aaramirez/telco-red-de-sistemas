@@ -9,3 +9,87 @@ Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso e
 ## Tabla de contenido
 
 - [Tabla de contenido](https://aaramirez.github.io/telco-red-de-sistemas/temario.md)
+
+## Parte 1 · Antecedentes
+
+- [01. Del organigrama al resultado](https://aaramirez.github.io/telco-red-de-sistemas/01-del-organigrama-al-resultado.md)
+- [02. El pensamiento sistémico](https://aaramirez.github.io/telco-red-de-sistemas/02-el-pensamiento-sistemico.md)
+- [03. La empresa como sistema viable](https://aaramirez.github.io/telco-red-de-sistemas/03-la-empresa-como-sistema-viable.md)
+- [04. Resultados y estructuras modernas](https://aaramirez.github.io/telco-red-de-sistemas/04-gestion-por-resultados-y-estructuras.md)
+
+## Parte 2 · Base teórica del modelo
+
+- [05. Qué es un sistema](https://aaramirez.github.io/telco-red-de-sistemas/05-que-es-un-sistema.md)
+- [06. Qué no es un sistema](https://aaramirez.github.io/telco-red-de-sistemas/06-que-no-es-un-sistema.md)
+- [07. Orientado a resultados](https://aaramirez.github.io/telco-red-de-sistemas/07-el-sistema-orientado-a-resultados.md)
+- [08. Personas, capacidades y roles](https://aaramirez.github.io/telco-red-de-sistemas/08-personas-capacidades-y-roles.md)
+- [09. La ficha de arquitectura](https://aaramirez.github.io/telco-red-de-sistemas/09-la-ficha-de-arquitectura.md)
+- [10. Cómo se implementa un sistema](https://aaramirez.github.io/telco-red-de-sistemas/10-como-se-implementa-un-sistema.md)
+- [11. Interfaces y contratos](https://aaramirez.github.io/telco-red-de-sistemas/11-interfaces-y-contratos.md)
+- [12. Gobierno y autonomía](https://aaramirez.github.io/telco-red-de-sistemas/12-gobierno-decisiones-y-autonomia.md)
+
+## Parte 3 · Fibra Ejemplo: el árbol y el mapa
+
+- [13. Fibra Ejemplo hoy](https://aaramirez.github.io/telco-red-de-sistemas/13-fibra-ejemplo-hoy.md)
+- [14. El árbol de valor](https://aaramirez.github.io/telco-red-de-sistemas/14-el-arbol-de-valor.md)
+- [15. Las metas de la dirección](https://aaramirez.github.io/telco-red-de-sistemas/15-las-metas-de-la-direccion.md)
+- [16. El mapa de 35 sistemas](https://aaramirez.github.io/telco-red-de-sistemas/16-el-mapa-de-35-sistemas.md)
+- [17. Cómo leer un expediente](https://aaramirez.github.io/telco-red-de-sistemas/17-como-leer-un-expediente.md)
+
+## Parte 4 · Metasistema y resultados económicos
+
+- [18. S00 Generación de valor](https://aaramirez.github.io/telco-red-de-sistemas/18-s00-generacion-de-valor.md)
+- [19. S01 Rentabilidad operativa](https://aaramirez.github.io/telco-red-de-sistemas/19-s01-rentabilidad-operativa.md)
+- [20. S02 Crecimiento de ingresos](https://aaramirez.github.io/telco-red-de-sistemas/20-s02-crecimiento-de-ingresos.md)
+- [21. S03 Eficiencia de gastos](https://aaramirez.github.io/telco-red-de-sistemas/21-s03-eficiencia-de-gastos.md)
+
+## Parte 5 · Sistemas de ingresos
+
+- [22. I01 Adquisición](https://aaramirez.github.io/telco-red-de-sistemas/22-i01-adquisicion.md)
+- [23. I02 Retención](https://aaramirez.github.io/telco-red-de-sistemas/23-i02-retencion.md)
+- [24. I03 Expansión](https://aaramirez.github.io/telco-red-de-sistemas/24-i03-expansion.md)
+- [25. I04 Reactivación](https://aaramirez.github.io/telco-red-de-sistemas/25-i04-reactivacion.md)
+- [26. I05 Monetización](https://aaramirez.github.io/telco-red-de-sistemas/26-i05-monetizacion.md)
+- [27. I06 Desarrollo de mercados](https://aaramirez.github.io/telco-red-de-sistemas/27-i06-desarrollo-de-mercados.md)
+- [28. I07 Desarrollo de productos](https://aaramirez.github.io/telco-red-de-sistemas/28-i07-desarrollo-de-productos.md)
+- [29. I08 Aseguramiento de ingresos](https://aaramirez.github.io/telco-red-de-sistemas/29-i08-aseguramiento-de-ingresos.md)
+
+## Parte 6 · Sistemas de gastos
+
+- [30. G01 Operación de red](https://aaramirez.github.io/telco-red-de-sistemas/30-g01-operacion-de-red.md)
+- [31. G02 Mantenimiento](https://aaramirez.github.io/telco-red-de-sistemas/31-g02-mantenimiento.md)
+- [32. G03 Instalaciones](https://aaramirez.github.io/telco-red-de-sistemas/32-g03-instalaciones.md)
+- [33. G04 Atención al cliente](https://aaramirez.github.io/telco-red-de-sistemas/33-g04-atencion-al-cliente.md)
+- [34. G05 Productividad](https://aaramirez.github.io/telco-red-de-sistemas/34-g05-productividad.md)
+- [35. G06 Operación tecnológica](https://aaramirez.github.io/telco-red-de-sistemas/35-g06-operacion-tecnologica.md)
+- [36. G07 Abastecimiento y proveedores](https://aaramirez.github.io/telco-red-de-sistemas/36-g07-abastecimiento.md)
+- [37. G08 Eficiencia administrativa](https://aaramirez.github.io/telco-red-de-sistemas/37-g08-eficiencia-administrativa.md)
+
+## Parte 7 · Sistemas habilitadores
+
+- [38. T01 Inteligencia empresarial](https://aaramirez.github.io/telco-red-de-sistemas/38-t01-inteligencia-empresarial.md)
+- [39. T02 Desarrollo del talento](https://aaramirez.github.io/telco-red-de-sistemas/39-t02-desarrollo-del-talento.md)
+- [40. T03 IA y automatización](https://aaramirez.github.io/telco-red-de-sistemas/40-t03-ia-y-automatizacion.md)
+- [41. T04 Innovación](https://aaramirez.github.io/telco-red-de-sistemas/41-t04-innovacion.md)
+- [42. T05 Experiencia del cliente](https://aaramirez.github.io/telco-red-de-sistemas/42-t05-experiencia-del-cliente.md)
+- [43. T06 Riesgos y cumplimiento](https://aaramirez.github.io/telco-red-de-sistemas/43-t06-riesgos-y-cumplimiento.md)
+- [44. T07 Infraestructura y activos](https://aaramirez.github.io/telco-red-de-sistemas/44-t07-infraestructura-y-activos.md)
+- [45. T08 Aprendizaje y mejora continua](https://aaramirez.github.io/telco-red-de-sistemas/45-t08-aprendizaje-y-mejora.md)
+- [46. T09 Tecnología y datos](https://aaramirez.github.io/telco-red-de-sistemas/46-t09-tecnologia-y-datos.md)
+- [47. T10 Finanzas y tesorería](https://aaramirez.github.io/telco-red-de-sistemas/47-t10-finanzas-y-tesoreria.md)
+
+## Parte 8 · Sistemas de gobierno
+
+- [48. D01 Dirección estratégica](https://aaramirez.github.io/telco-red-de-sistemas/48-d01-direccion-estrategica.md)
+- [49. D02 Gestión de resultados](https://aaramirez.github.io/telco-red-de-sistemas/49-d02-gestion-de-resultados.md)
+- [50. D03 Asignación de recursos](https://aaramirez.github.io/telco-red-de-sistemas/50-d03-asignacion-de-recursos.md)
+- [51. D04 Coordinación y conflictos](https://aaramirez.github.io/telco-red-de-sistemas/51-d04-coordinacion-y-conflictos.md)
+- [52. D05 Evaluación y adaptación](https://aaramirez.github.io/telco-red-de-sistemas/52-d05-evaluacion-y-adaptacion.md)
+
+## Parte 9 · Integración y puesta en marcha
+
+- [53. La revisión transversal](https://aaramirez.github.io/telco-red-de-sistemas/53-la-revision-transversal.md)
+- [54. La hoja de ruta](https://aaramirez.github.io/telco-red-de-sistemas/54-la-hoja-de-ruta.md)
+- [55. La plataforma ESM](https://aaramirez.github.io/telco-red-de-sistemas/55-la-plataforma-esm.md)
+- [56. Un año de operación](https://aaramirez.github.io/telco-red-de-sistemas/56-un-ano-de-operacion.md)
+- [57. Críticas y límites](https://aaramirez.github.io/telco-red-de-sistemas/57-criticas-y-limites.md)

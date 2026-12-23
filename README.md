@@ -4,7 +4,7 @@ Caso de estudio completo de un operador de fibra organizado por resultados: los 
 
 **Ver en línea:** https://aaramirez.github.io/telco-red-de-sistemas/
 
-Este repositorio solo tiene el sitio generado. El curso está en preparación: la tabla de contenido ya está publicada para revisión.
+Este repositorio solo tiene el sitio generado. Caso completo: 57 capítulos con laboratorios interactivos, diagramas, prácticas y la lista de implantación de cada sistema; cada página se descarga también en Markdown.
 
 | # | Capítulo |
 |---|---|

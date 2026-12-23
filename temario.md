@@ -337,7 +337,7 @@ El inventario completo (el metasistema, tres de resultados económicos, ocho de 
 La guía de las 35 páginas que siguen: el orden en que conviene leerlas, cómo se nombran los indicadores, contratos y decisiones, cómo se marcan los supuestos y los pendientes, y la ficha ejecutiva de retención como muestra.
 
 - El orden de lectura: por categoría o por el orden de diseño (resultados, rentabilidad, crecimiento, retención, adquisición, eficiencia, inteligencia y recursos)
-- Los identificadores: I02.KPI.01, I02.INT.03, I02.ROLE.01, R014
+- Los identificadores: KPI.I02.CHURN_MENSUAL, INT-I02-03, CR-I02, DEC-I02-002, CI-R014
 - Supuesto, pendiente de validación e ilustrativo: cómo se marcan
 - La ficha ejecutiva de retención como muestra
 - Los expedientes en Markdown para descargar y usar como plantilla
@@ -586,7 +586,7 @@ Precio, planes y promociones: elasticidad, mezcla, descuentos y su efecto sobre 
 
 - La idea con una analogía, y qué no es este sistema (ni un departamento, ni un software, ni una lista de tareas)
 - Ficha ejecutiva: propósito, resultado, brecha, decisión pendiente, dueño, límites y próximos criterios de aceptación
-- Identidad y límites: optimizar precio y estructura de planes según valor y competencia; qué queda dentro, qué queda fuera y sus vecinos
+- Identidad y límites: fijar el precio y la estructura de planes según el valor para el cliente y la competencia; qué queda dentro, qué queda fuera y sus vecinos
 - Contrato de resultados: el indicador principal con su fórmula, universo, fuente, línea base de Fibra Ejemplo, meta, umbrales y límites
 - Modelo causal: elasticidad; mix; disposición a pagar; promociones; competencia; reacción del cliente; signo, rezago, grado de control y evidencia de cada factor
 - Intervenciones y modo de operación: simular precios; experimentar con segmentos; controlar descuentos; monitorear churn; disparador, costo, efecto esperado y criterio de reversión
@@ -614,7 +614,7 @@ Llevar la red a zonas nuevas (Los Robles, Villa Sol, El Mirador): cobertura, dem
 
 - La idea con una analogía, y qué no es este sistema (ni un departamento, ni un software, ni una lista de tareas)
 - Ficha ejecutiva: propósito, resultado, brecha, decisión pendiente, dueño, límites y próximos criterios de aceptación
-- Identidad y límites: identificar y habilitar mercados o zonas con crecimiento viable; qué queda dentro, qué queda fuera y sus vecinos
+- Identidad y límites: elegir las zonas y mercados nuevos adonde conviene llevar la red; qué queda dentro, qué queda fuera y sus vecinos
 - Contrato de resultados: el indicador principal con su fórmula, universo, fuente, línea base de Fibra Ejemplo, meta, umbrales y límites
 - Modelo causal: cobertura; demanda; competencia; costo de entrada; capacidad; retorno; signo, rezago, grado de control y evidencia de cada factor
 - Intervenciones y modo de operación: mapear zonas; evaluar oportunidad; pilotos; validar factibilidad e incrementar cobertura; disparador, costo, efecto esperado y criterio de reversión
@@ -642,7 +642,7 @@ Productos nuevos con evidencia: descubrimiento, prototipo, prueba, catálogo, la
 
 - La idea con una analogía, y qué no es este sistema (ni un departamento, ni un software, ni una lista de tareas)
 - Ficha ejecutiva: propósito, resultado, brecha, decisión pendiente, dueño, límites y próximos criterios de aceptación
-- Identidad y límites: crear y mantener ofertas que resuelvan necesidades y generen valor; qué queda dentro, qué queda fuera y sus vecinos
+- Identidad y límites: mantener un catálogo de productos que responda a necesidades reales de los clientes y deje valor a la empresa; qué queda dentro, qué queda fuera y sus vecinos
 - Contrato de resultados: el indicador principal con su fórmula, universo, fuente, línea base de Fibra Ejemplo, meta, umbrales y límites
 - Modelo causal: necesidades; diseño; precio; factibilidad; time-to-market; adopción; signo, rezago, grado de control y evidencia de cada factor
 - Intervenciones y modo de operación: descubrimiento; prototipos; pruebas; catálogo; lanzamiento y retiro; disparador, costo, efecto esperado y criterio de reversión
@@ -670,7 +670,7 @@ Las fugas entre lo que la red entrega y lo que se factura: servicios sin factura
 
 - La idea con una analogía, y qué no es este sistema (ni un departamento, ni un software, ni una lista de tareas)
 - Ficha ejecutiva: propósito, resultado, brecha, decisión pendiente, dueño, límites y próximos criterios de aceptación
-- Identidad y límites: detectar y corregir fugas en ciclo orden–servicio–factura–cobro; qué queda dentro, qué queda fuera y sus vecinos
+- Identidad y límites: encontrar y cerrar fugas de dinero entre la orden, el servicio, la factura y el cobro; qué queda dentro, qué queda fuera y sus vecinos
 - Contrato de resultados: el indicador principal con su fórmula, universo, fuente, línea base de Fibra Ejemplo, meta, umbrales y límites
 - Modelo causal: servicios no facturados; tarifas erróneas; pedidos incompletos; conciliación; fraude; signo, rezago, grado de control y evidencia de cada factor
 - Intervenciones y modo de operación: conciliar crm/oss/bss/erp; investigar anomalías; corregir; prevenir recurrencias; disparador, costo, efecto esperado y criterio de reversión
@@ -930,7 +930,7 @@ Datos que deciden: definiciones únicas de indicadores, tableros, alertas, pron�
 
 - La idea con una analogía, y qué no es este sistema (ni un departamento, ni un software, ni una lista de tareas)
 - Ficha ejecutiva: propósito, resultado, brecha, decisión pendiente, dueño, límites y próximos criterios de aceptación
-- Identidad y límites: convertir información empresarial en evidencia, pronósticos y decisiones; qué queda dentro, qué queda fuera y sus vecinos
+- Identidad y límites: que una cifra signifique lo mismo para todos; qué queda dentro, qué queda fuera y sus vecinos
 - Contrato de resultados: el indicador principal con su fórmula, universo, fuente, línea base de Fibra Ejemplo, meta, umbrales y límites
 - Modelo causal: datos; semántica métricas; cobertura; analítica; adopción; sesgos; signo, rezago, grado de control y evidencia de cada factor
 - Intervenciones y modo de operación: construir modelos; tableros; alertas; diagnóstico y experimentos; disparador, costo, efecto esperado y criterio de reversión
@@ -1042,7 +1042,7 @@ El recorrido del cliente como fuente de causas: voz del cliente, journeys, fricc
 
 - La idea con una analogía, y qué no es este sistema (ni un departamento, ni un software, ni una lista de tareas)
 - Ficha ejecutiva: propósito, resultado, brecha, decisión pendiente, dueño, límites y próximos criterios de aceptación
-- Identidad y límites: diseñar y medir una experiencia coherente a través del ciclo de vida; qué queda dentro, qué queda fuera y sus vecinos
+- Identidad y límites: ver y corregir el recorrido completo del cliente como una sola experiencia; qué queda dentro, qué queda fuera y sus vecinos
 - Contrato de resultados: el indicador principal con su fórmula, universo, fuente, línea base de Fibra Ejemplo, meta, umbrales y límites
 - Modelo causal: voc; eventos de servicio; canales; journeys; tiempos; causas raíz; signo, rezago, grado de control y evidencia de cada factor
 - Intervenciones y modo de operación: mapear journeys; identificar fricciones; definir estándares; probar mejoras; disparador, costo, efecto esperado y criterio de reversión
@@ -1070,7 +1070,7 @@ Riesgos operativos, legales, de seguridad, de privacidad, de terceros y de IA: e
 
 - La idea con una analogía, y qué no es este sistema (ni un departamento, ni un software, ni una lista de tareas)
 - Ficha ejecutiva: propósito, resultado, brecha, decisión pendiente, dueño, límites y próximos criterios de aceptación
-- Identidad y límites: identificar y controlar riesgos y restricciones relevantes del sistema empresarial; qué queda dentro, qué queda fuera y sus vecinos
+- Identidad y límites: saber qué puede salir mal, cuánto costaría y qué control corresponde a cada riesgo; qué queda dentro, qué queda fuera y sus vecinos
 - Contrato de resultados: el indicador principal con su fórmula, universo, fuente, línea base de Fibra Ejemplo, meta, umbrales y límites
 - Modelo causal: riesgos operativos; legales; seguridad; privacidad; terceros; ia; signo, rezago, grado de control y evidencia de cada factor
 - Intervenciones y modo de operación: evaluación; controles; monitoreo; escalamiento; auditoría; disparador, costo, efecto esperado y criterio de reversión
@@ -1098,7 +1098,7 @@ El inventario vivo de la red: OLT, puertos PON, cajas NAP y fibra, su condición
 
 - La idea con una analogía, y qué no es este sistema (ni un departamento, ni un software, ni una lista de tareas)
 - Ficha ejecutiva: propósito, resultado, brecha, decisión pendiente, dueño, límites y próximos criterios de aceptación
-- Identidad y límites: gestionar ciclo de vida, disponibilidad y utilización de activos; qué queda dentro, qué queda fuera y sus vecinos
+- Identidad y límites: saber qué hay en la red, dónde está y cuánto le queda, y pedir capacidad a tiempo; qué queda dentro, qué queda fuera y sus vecinos
 - Contrato de resultados: el indicador principal con su fórmula, universo, fuente, línea base de Fibra Ejemplo, meta, umbrales y límites
 - Modelo causal: inventario; condición; capacidad; ubicación; amortización; demanda; signo, rezago, grado de control y evidencia de cada factor
 - Intervenciones y modo de operación: inventariar; planificar inversiones; optimizar utilización; renovar/decomisar; disparador, costo, efecto esperado y criterio de reversión
@@ -1126,7 +1126,7 @@ Que la empresa aprenda: lecciones con evidencia que cambian procesos, políticas
 
 - La idea con una analogía, y qué no es este sistema (ni un departamento, ni un software, ni una lista de tareas)
 - Ficha ejecutiva: propósito, resultado, brecha, decisión pendiente, dueño, límites y próximos criterios de aceptación
-- Identidad y límites: convertir evidencia de operaciones e intervenciones en cambios replicables; qué queda dentro, qué queda fuera y sus vecinos
+- Identidad y límites: lograr que lo aprendido cambie una regla y siga cambiado; qué queda dentro, qué queda fuera y sus vecinos
 - Contrato de resultados: el indicador principal con su fórmula, universo, fuente, línea base de Fibra Ejemplo, meta, umbrales y límites
 - Modelo causal: calidad evidencia; experimentos; transferencia; capacidad cambio; signo, rezago, grado de control y evidencia de cada factor
 - Intervenciones y modo de operación: evaluar; documentar lecciones; actualizar procesos y skills; compartir; disparador, costo, efecto esperado y criterio de reversión
@@ -1270,7 +1270,7 @@ Personas, presupuesto y capacidad de IA donde más contribuyen: asignar y reasig
 
 - La idea con una analogía, y qué no es este sistema (ni un departamento, ni un software, ni una lista de tareas)
 - Ficha ejecutiva: propósito, resultado, brecha, decisión pendiente, dueño, límites y próximos criterios de aceptación
-- Identidad y límites: distribuir presupuesto, talento y capacidad según contribución y restricciones; qué queda dentro, qué queda fuera y sus vecinos
+- Identidad y límites: repartir dinero, tiempo de las personas y capacidad según lo que cada pedido promete devolver y la restricción que hoy manda; qué queda dentro, qué queda fuera y sus vecinos
 - Contrato de resultados: el indicador principal con su fórmula, universo, fuente, línea base de Fibra Ejemplo, meta, umbrales y límites
 - Modelo causal: capacidad disponible; demanda; restricciones; costo; oportunidad; riesgo; signo, rezago, grado de control y evidencia de cada factor
 - Intervenciones y modo de operación: asignar y reasignar; resolver sobrecarga; proteger compromisos; revisar impacto; disparador, costo, efecto esperado y criterio de reversión
@@ -1326,7 +1326,7 @@ La arquitectura que se revisa a sí misma: evaluar si los 35 sistemas sirven, fu
 
 - La idea con una analogía, y qué no es este sistema (ni un departamento, ni un software, ni una lista de tareas)
 - Ficha ejecutiva: propósito, resultado, brecha, decisión pendiente, dueño, límites y próximos criterios de aceptación
-- Identidad y límites: evaluar efectividad del diseño y modificar sistemas, roles o relaciones; qué queda dentro, qué queda fuera y sus vecinos
+- Identidad y límites: revisar si la forma del mapa de sistemas sigue sirviendo y proponer cambios de sistemas, roles o relaciones con evidencia; qué queda dentro, qué queda fuera y sus vecinos
 - Contrato de resultados: el indicador principal con su fórmula, universo, fuente, línea base de Fibra Ejemplo, meta, umbrales y límites
 - Modelo causal: resultados; evidencia; carga; interdependencias; cambios entorno; signo, rezago, grado de control y evidencia de cada factor
 - Intervenciones y modo de operación: revisar arquitectura; validar impacto; fusionar/descomponer; retirar sistemas; disparador, costo, efecto esperado y criterio de reversión
@@ -1357,7 +1357,7 @@ Cómo se comprueba que los 35 sistemas cuadran entre sí, en qué orden se impla
 Las pruebas que se le hacen al conjunto: el puente financiero contra la contabilidad, el doble conteo de ingresos y ahorros, la capacidad compartida sin sobreasignar, los contratos con sus dos extremos y los conflictos entre metas.
 
 - El puente de EBITDA conciliado: la suma de los sistemas contra el libro mayor
-- Ingresos y ahorros que se cuentan dos veces: I06 e I07 contra I01 e I03, G05 contra G08
+- Ingresos y ahorros que se cuentan dos veces: I06 e I07 contra I01 e I03, G05 contra G03 y G04, G07 contra G08
 - Capacidad compartida: nadie por encima del 100 %
 - Contratos con dos extremos: las 77 relaciones revisadas
 - Metas en conflicto: crecer 5 % al mes y bajar costos al mismo tiempo
